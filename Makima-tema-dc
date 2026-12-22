@@ -1,0 +1,23 @@
+/* @name Makima-tema-dc
+ * @author ben
+ * @description Makima arka planli tema
+ */
+
+:root {
+  --bg-tertiary: #16161e;
+  --bg-secondary: #1a1b26;
+  --bg-primary: #1f2335;
+  --bg-elevated: #292e42;
+
+  --accent-color: #d94646;
+  --ui-border-color: #4a2020;
+
+  --text-normal: #f0e6e6;
+  --text-muted: #a68a8a;
+
+  --radius-scale: 1.0;
+
+  --background-image: url("https://cdn.discordapp.com/attachments/1583061008426213468/1585032290512281661/IMG_7b45ed0e-abf4-406e-a2b5-3633b3819a02.jpg?ex=6b2c2fda&is=6b2ade5a&hm=fec7009839efffd7eb22c2c7cb4dfd5b06df824501f3923e41dacbef08c06058&");
+  --background-opacity: 0.35;
+  --panel-opacity: 0.78;
+}
